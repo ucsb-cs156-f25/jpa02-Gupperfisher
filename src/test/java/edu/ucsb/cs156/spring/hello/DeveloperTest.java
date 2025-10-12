@@ -41,12 +41,12 @@ public class DeveloperTest {
     public void getTeam_returns_correct_teamNames()
     {
 	    Team t = Developer.getTeam();
-	     assertTrue(t.getMembers().contains("Joseph N."),"Team should contain Joseph");
-	      assertTrue(t.getMembers().contains("Kham A."),"Team should contain Kham");
-	       assertTrue(t.getMembers().contains("Charlie N."),"Team should contain Charlie");
-	        assertTrue(t.getMembers().contains("Keigo O."),"Team should contain Keigo");
-		 assertTrue(t.getMembers().contains("Sarah Y."),"Team should contain Sarah");
-		  assertTrue(t.getMembers().contains("Saanvi P."),"Team should contain Saavni");
+	     assertTrue(t.getMembers().contains("Joseph"),"Team should contain Joseph");
+	      assertTrue(t.getMembers().contains("Kham"),"Team should contain Kham");
+	       assertTrue(t.getMembers().contains("Charlie"),"Team should contain Charlie");
+	        assertTrue(t.getMembers().contains("Keigo"),"Team should contain Keigo");
+		 assertTrue(t.getMembers().contains("Sarah"),"Team should contain Sarah");
+		  assertTrue(t.getMembers().contains("Saanvi"),"Team should contain Saavni");
     }
 
     @Test
@@ -65,12 +65,12 @@ public class DeveloperTest {
 	    Team k = Developer.getTeam();
 	    Team n;
 	    n = new Team("f25-10");
-            n.addMember("Joseph N.");
-            n.addMember("Kham A.");
-            n.addMember("Charlie N.");
+            n.addMember("Joseph");
+            n.addMember("Kham");
+            n.addMember("Charlie");
             n.addMember("Otto Von B.");
-            n.addMember("Sarah Y.");
-            n.addMember("Saanvi P.");
+            n.addMember("Sarah");
+            n.addMember("Saanvi");
 
 	    assertTrue(t.equals(t));
 	    assertTrue(t.equals(k));
