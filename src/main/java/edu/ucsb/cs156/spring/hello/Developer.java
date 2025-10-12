@@ -32,8 +32,6 @@ public class Developer {
      * Get the developers team
      * @return developers team as a Java object
      */
-
-['KHAM', 'KEIGO', 'JOSEPH ALEXANDER', 'CHARLIE', 'SAANVI', 'SARAH HU']
     
     public static Team getTeam() {
         Team team = new Team("f25-10");
