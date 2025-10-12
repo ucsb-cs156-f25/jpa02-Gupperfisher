@@ -32,15 +32,17 @@ public class Developer {
      * Get the developers team
      * @return developers team as a Java object
      */
+
+['KHAM', 'KEIGO', 'JOSEPH ALEXANDER', 'CHARLIE', 'SAANVI', 'SARAH HU']
     
     public static Team getTeam() {
         Team team = new Team("f25-10");
-        team.addMember("Joseph N.");
-        team.addMember("Kham A.");
-        team.addMember("Charlie N.");
-        team.addMember("Keigo O.");
-        team.addMember("Sarah Y.");
-        team.addMember("Saanvi P.");
+        team.addMember("KHAM");
+        team.addMember("KEIGO");
+        team.addMember("CHARLIE");
+        team.addMember("SAANVI");
+        team.addMember("SARAH HU");
+        team.addMember("JOSEPH ALEXANDER");
         return team;
     }
 }
