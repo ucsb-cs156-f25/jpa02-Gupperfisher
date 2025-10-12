@@ -73,7 +73,7 @@ public class DeveloperTest {
             n.addMember("Saanvi P.");
 
 	    assertTrue(t.equals(t));
-	    //assertTrue(t.equals(k));
+	    assertTrue(t.equals(k));
 	    assertTrue(!t.equals(number));
 	    assertTrue(!t.equals(n));
     }
