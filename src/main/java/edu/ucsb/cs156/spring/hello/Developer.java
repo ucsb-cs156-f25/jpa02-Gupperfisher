@@ -37,10 +37,10 @@ public class Developer {
         Team team = new Team("f25-10");
         team.addMember("KHAM");
         team.addMember("KEIGO");
+        team.addMember("JOSEPH ALEXANDER");
         team.addMember("CHARLIE");
         team.addMember("SAANVI");
         team.addMember("SARAH HU");
-        team.addMember("JOSEPH ALEXANDER");
         return team;
     }
 }
