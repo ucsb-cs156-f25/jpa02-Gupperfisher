@@ -36,17 +36,17 @@ public class DeveloperTest {
 	    Team t = Developer.getTeam();
 	    assertEquals("f25-10", t.getName());
     }
-
+	
     @Test
     public void getTeam_returns_correct_teamNames()
     {
 	    Team t = Developer.getTeam();
-	     assertTrue(t.getMembers().contains("Joseph"),"Team should contain Joseph");
-	      assertTrue(t.getMembers().contains("Kham"),"Team should contain Kham");
-	       assertTrue(t.getMembers().contains("Charlie"),"Team should contain Charlie");
-	        assertTrue(t.getMembers().contains("Keigo"),"Team should contain Keigo");
-		 assertTrue(t.getMembers().contains("Sarah"),"Team should contain Sarah");
-		  assertTrue(t.getMembers().contains("Saanvi"),"Team should contain Saavni");
+	     assertTrue(t.getMembers().contains("JOSEPH ALEXANDER"),"Team should contain JOSEPH ALEXANDER");
+	      assertTrue(t.getMembers().contains("KHAM"),"Team should contain KHAM");
+	       assertTrue(t.getMembers().contains("CHARLIE"),"Team should contain CHARLIE");
+	        assertTrue(t.getMembers().contains("KEIGO"),"Team should contain KEIGO");
+		 assertTrue(t.getMembers().contains("SARAH HU"),"Team should contain SARAH HU");
+		  assertTrue(t.getMembers().contains("SAANVI"),"Team should contain SAANVI");
     }
 
     @Test
@@ -56,7 +56,7 @@ public class DeveloperTest {
 	    team = new Team("test-team");
 	    assertEquals("Team(name=test-team, members=[])", team.toString());
     }
-
+	
     @Test
     public void equals_returns_correct_boolean()
     {
@@ -66,7 +66,7 @@ public class DeveloperTest {
 	    Team n;
 	    n = new Team("f25-10");
             n.addMember("Joseph");
-            n.addMember("Kham");
+            n.addMember("KHAM");
             n.addMember("Charlie");
             n.addMember("Otto Von B.");
             n.addMember("Sarah");
