@@ -76,6 +76,12 @@ public class DeveloperTest {
 	    assertTrue(t.equals(k));
 	    assertTrue(!t.equals(number));
 	    assertTrue(!t.equals(n));
+
+	    n.setName("prime");
+
+	    assertTrue(!t.equals(n));
+
+	    n.setMembers(k.getMembers());
     }
 
     @Test
